@@ -1,0 +1,17 @@
+{
+    "model_type": "GRU",
+    "window_size": 24,
+    "feature_columns": [
+        "pm10_lag_1",
+        "pm10_lag_24",
+        "pm10_roll_3",
+        "pm10_roll_24",
+        "hour_sin",
+        "hour_cos",
+        "dow_sin",
+        "dow_cos"
+    ],
+    "target": "pm10",
+    "time_column": "datetime",
+    "train_year": 2024
+}
