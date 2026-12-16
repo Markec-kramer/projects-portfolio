@@ -1,0 +1,16 @@
+{
+  "best_model_name": "RNN",
+  "rmse": 1.7651469841074257,
+  "window_size": 186,
+  "expected_input_shape_per_sample": [
+    1,
+    186
+  ],
+  "reshape_for_predict": [
+    1,
+    1,
+    186
+  ],
+  "model_file": "naloga6_model.h5",
+  "scaler_file": "naloga6_scaler.pkl"
+}

@@ -1,0 +1,10 @@
+{
+  "best_model_name": "ExtraTrees",
+  "metric": "RMSE",
+  "mean_rmse": 148.29593743111633,
+  "columns_file": "naloga4_columns.json",
+  "numeric_columns_file": "naloga4_numeric_cols.json",
+  "scaler_file": "naloga4_scaler.pkl",
+  "model_file": "naloga4_model.joblib",
+  "model_type": "sklearn_joblib"
+}

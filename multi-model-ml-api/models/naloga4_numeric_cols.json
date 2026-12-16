@@ -1,0 +1,11 @@
+[
+  "hour",
+  "temperature",
+  "humidity",
+  "wind_speed",
+  "visibility",
+  "dew_point_temperature",
+  "solar_radiation",
+  "rainfall",
+  "snowfall"
+]
