@@ -1,0 +1,23 @@
+{
+  "features": {
+    "temperature": 21.8,
+    "hour": 16,
+    "humidity": 97,
+    "wind_speed": 1.8,
+    "visibility": 206,
+    "dew_point_temperature": 21.2,
+    "solar_radiation": 0.18,
+    "rainfall": 0,
+    "snowfall": 0,
+    "month": 5,
+    "year": 2018,
+    "day": 16,
+    "weekday": 2,
+    "is_weekend": 0,
+    "dew_temp_ratio": 0.9725,
+    "temp_x_humidity": 2114.6,
+    "seasons_Spring": 1,
+    "holiday_No Holiday": 1,
+    "work_hours_Yes": 1
+  }
+}
